@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="399.0" prefWidth="357.0" xmlns="http://javafx.com/javafx/10.0.2-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.ScoreboardWindowController">
+   <children>
+      <TableView fx:id="scoreboardTable" layoutX="14.0" layoutY="42.0" prefHeight="348.0" prefWidth="331.0">
+        <columns>
+          <TableColumn fx:id="nicknameColumn" prefWidth="99.0" text="Nazwa Gracza" />
+          <TableColumn fx:id="moveCountColumn" prefWidth="91.0" text="Liczba tur" />
+            <TableColumn fx:id="dateColumn" prefWidth="139.0" text="Data" />
+        </columns>
+      </TableView>
+      <Label layoutX="14.0" layoutY="2.0" prefHeight="39.0" prefWidth="331.0" text="                Najlepsze rezultaty">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font></Label>
+   </children>
+</AnchorPane>
